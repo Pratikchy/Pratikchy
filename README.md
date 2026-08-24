@@ -57,50 +57,51 @@ Cross-platform spiritual companion app inspired by Bhagavad Gita teachings, feat
 
 **Tech:** Flutter • Dart • Firebase • Provider
 
+### 🔧 Predictive Maintenance
 
+A web-based project focused on predictive maintenance and data-driven analysis.
 
-## 📊 GitHub Stats
+**Tech:** Python • Machine Learning • Data Analysis
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pratikchy&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratikchy&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
+### 💼 Payroll Management System
+
+A Java Swing and MySQL-based desktop application for managing employee information, salaries, allowances, deductions, and payroll records.
+
+**Tech:** Java • Java Swing • MySQL
+
+### 💰 Employee TDS Management
+
+A full-stack web application for managing employee TDS calculations and generating Form 16.
+
+**Tech:** Node.js • Express • MongoDB • HTML • CSS • JavaScript
+
+### 🎵 Spotify Clone
+
+A web-based music streaming interface inspired by Spotify, built using frontend web technologies.
+
+**Tech:** HTML • CSS • JavaScript
 
 ---
 
-## 🔥 Contribution Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Pratikchy&theme=tokyonight&hide_border=true"/>
-</p>
-
----
 
 ## 🎯 Currently Learning
 
-```text
-AI & Machine Learning
-        ↓
-Natural Language Processing
-        ↓
-Backend Development
-        ↓
-Full-Stack Applications
-```
+`Artificial Intelligence` • `Machine Learning` • `NLP` • `Backend Development` • `Full-Stack Development`
 
 ---
 
 ## 📫 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/Pratikchy">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Pratikchy-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/pratik-kumar-chaudhary-889527324/">
+    <img src="https://img.shields.io/badge/LinkedIn-Pratik%20Kumar%20Chaudhary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:pratikchaudhary445@gmail.com">
+    <img src="https://img.shields.io/badge/Email-pratikchaudhary445%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
